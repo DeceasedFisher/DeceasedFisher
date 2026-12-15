@@ -11,4 +11,5 @@ $${\color{#f2c855} Hi-follow-my-main-account-if-you-want }$$ <br>
 <p align="center">
 <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/f9321d7244ea9620be0540008327b03721404bce/wah-pleading-emoji.gif" width="460">
 </p>
-$${\color{#d9be75} hi-dean🥺 }$$ <br>
+
+$${\color{#f2c855} Hi-follow-my-main-account-if-you-want }$$ <br>
