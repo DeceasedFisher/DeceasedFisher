@@ -1,13 +1,14 @@
 
-$${\color{#7461ad} Hi-follow-my-main-account-if-you-want }$$ <br>
+$${\color{#f2c855} Hi-follow-my-main-account-if-you-want }$$ <br>
 
 <p>
   <p align="center">
-    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/6a232c42a49da548f63072142ae361b82675f858/wing2.gif" >
-    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/3fa5e930683f6477a4454332f8b3712ddccc75f7/pngtree-cloudy-to-clear-image_1347408-removebg-preview.png" width="20" >
-    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/6a232c42a49da548f63072142ae361b82675f858/wing1.gif" >
+    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/4daba343edb76fe0536a018102983a090cbb1b73/gold52.gif" width="20" >
+    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/4daba343edb76fe0536a018102983a090cbb1b73/gold376.gif" width="50" >
+    <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/4daba343edb76fe0536a018102983a090cbb1b73/gold384.gif" width="25" >
 </p> 
 
 <p align="center">
 <img src="https://github.com/DeceasedFisher/DeceasedFisher/blob/f9321d7244ea9620be0540008327b03721404bce/wah-pleading-emoji.gif" width="460">
 </p>
+$${\color{#d9be75} hi-dean🥺 }$$ <br>
